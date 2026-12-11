@@ -70,3 +70,48 @@ Each microservice owns its own database.
 One service must not directly access another service's database.
 
 Services communicate through APIs or events.
+
+## 4. Service Communication
+
+### Synchronous Communication
+- REST APIs are used for communication between services.
+- OpenFeign is used to simplify HTTP communication between microservices.
+
+### Asynchronous Communication
+- Apache Kafka is used for event-based communication.
+- Services can publish and consume events without waiting for an immediate response.
+
+## 5. Service Discovery
+
+- Netflix Eureka Server acts as the Service Discovery Server.
+- Each microservice registers itself with Eureka.
+- Services can discover other registered services through Eureka.
+
+## 6. Security Architecture
+
+- Spring Security is used to secure APIs.
+- JWT is used for authentication.
+- BCrypt is used to hash user passwords.
+- Role-Based Authorization controls access based on user roles.
+
+## 7. Infrastructure
+
+- Java 21
+- Spring Boot
+- Spring Cloud
+- Netflix Eureka
+- Spring Data MongoDB
+- MongoDB
+- Apache Kafka
+- Docker
+- Docker Compose
+- Maven
+- JUnit 5
+- Mockito
+- Postman
+- Swagger / OpenAPI
+
+## 8. Payment Processing
+
+- Payment Service supports MOCK payment processing only.
+- No real money transactions are performed.
